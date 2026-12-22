@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Maison Barber, une maquette de salon de barbier contemporain à Lyon. Découvrez le salon, ses prestations et son équipe.">
+    <title>Maison Barber — Barbier contemporain à Lyon | Concept</title>
+    <meta name="theme-color" content="#181817">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Maison Barber — Le détail fait la différence">
+    <meta property="og:description" content="Découvrez un concept de salon de barbier contemporain à Lyon : prestations, équipe et réservation interactive de démonstration.">
+    <meta property="og:url" content="https://maison-barber-concept.netlify.app/">
+    <meta property="og:image" content="https://maison-barber-concept.netlify.app/assets/hero.webp">
+    <meta property="og:locale" content="fr_FR">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://maison-barber-concept.netlify.app/">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="fonts.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#accueil">Aller au contenu</a>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <header>
+        <a class="logo" href="#accueil">MAISON<span>BARBER</span></a>
+        <button id="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false">☰</button>
+        <nav id="nav" aria-label="Navigation principale">
+            <a href="#salon">Le salon</a>
+            <a href="#prestations">Prestations</a>
+            <a href="#equipe">Équipe</a>
+            <a href="#avis">Avis</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a class="btn small" href="#reservation">Réserver</a>
+    </header>
+
+    <main>
+        <!-- ==================== ACCUEIL ==================== -->
+        <section class="hero" id="accueil">
+            <picture class="hero-image" aria-hidden="true">
+                <source media="(max-width: 700px)" srcset="assets/hero-mobile.webp">
+                <img src="assets/hero.webp" alt="" width="1800" height="1195" fetchpriority="high" decoding="async">
+            </picture>
+            <div>
+                <p class="eyebrow">LYON · BARBIER CONTEMPORAIN</p>
+                <h1>Le détail fait<br>la <em>différence.</em></h1>
+                <p>
+                    Un savoir-faire précis, un moment pour soi.
+                    Découvrez une autre vision du salon de barbier.
+                </p>
+                <a class="btn" href="#reservation">Prendre rendez-vous ↗</a>
+                <a class="secondary" href="#prestations">Nos prestations ↓</a>
+            </div>
+        </section>
+
+        <div class="strip">
+            COUPE DE PRÉCISION <span>✦</span>
+            RITUEL BARBE <span>✦</span>
+            SERVICE SUR MESURE
+        </div>
+
+        <!-- ==================== LE SALON ==================== -->
+        <section id="salon">
+            <div class="split">
+                <div>
+                    <p class="eyebrow">NOTRE UNIVERS</p>
+                    <h2>Plus qu'une coupe.<br><em>Une expérience.</em></h2>
+                    <p>
+                        Maison Barber imagine un lieu où le savoir-faire traditionnel
+                        rencontre une esthétique contemporaine. Chaque rendez-vous
+                        commence par une écoute de vos envies.
+                    </p>
+                    <p>
+                        Installez-vous, profitez du moment et découvrez
+                        un service pensé dans les moindres détails.
+                    </p>
+                </div>
+                <img
+                    src="assets/salon.webp" width="1200" height="800"
+                    alt="Intérieur de salon de barbier"
+                    loading="lazy"
+                >
+            </div>
+            <div class="gallery">
+                <img
+                    src="assets/gallery-1.webp" width="800" height="533"
+                    alt="Espace de coiffure"
+                    loading="lazy"
+                >
+                <img
+                    src="assets/gallery-2.webp" width="800" height="533"
+                    alt="Ambiance de salon"
+                    loading="lazy"
+                >
+            </div>
+        </section>
+
+        <!-- ==================== PRESTATIONS ==================== -->
+        <section id="prestations" class="dark">
+            <p class="eyebrow">LA CARTE</p>
+            <h2>Nos prestations</h2>
+            <div class="cards">
+                <article>
+                    <span>01</span>
+                    <h3>Coupe signature</h3>
+                    <p>Consultation, coupe et coiffage.</p>
+                    <div class="service-meta"><strong>28 €</strong><span>45 min</span></div><a class="text-action" data-service="coupe" href="#reservation">Choisir cette prestation ↗</a>
+                </article>
+                <article>
+                    <span>02</span>
+                    <h3>Rituel barbe</h3>
+                    <p>Taille, contours et soin.</p>
+                    <div class="service-meta"><strong>18 €</strong><span>30 min</span></div><a class="text-action" data-service="barbe" href="#reservation">Choisir cette prestation ↗</a>
+                </article>
+                <article>
+                    <span>03</span>
+                    <h3>Coupe &amp; barbe</h3>
+                    <p>Le rendez-vous complet.</p>
+                    <div class="service-meta"><strong>40 €</strong><span>60 min</span></div><a class="text-action" data-service="complet" href="#reservation">Choisir cette prestation ↗</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==================== NOTRE ÉQUIPE ==================== -->
+        <section id="equipe">
+            <p class="eyebrow">LES ARTISANS</p>
+            <h2>Notre équipe</h2>
+            <div class="cards team">
+                <article>
+                    <img
+                        src="assets/lucas.webp" width="800" height="533"
+                        alt="Portrait illustratif de Lucas"
+                        loading="eager"
+                        decoding="auto"
+                    >
+                    <h3>Lucas</h3>
+                    <p>Fondateur · Coupes classiques</p><a class="team-link" data-barber="Lucas" href="#reservation">Réserver avec Lucas ↗</a>
+                </article>
+                <article>
+                    <img
+                        src="assets/adam.webp" width="800" height="1200"
+                        alt="Portrait illustratif d'Adam"
+                        loading="eager"
+                        decoding="auto"
+                    >
+                    <h3>Adam</h3>
+                    <p>Barbier · Dégradés</p><a class="team-link" data-barber="Adam" href="#reservation">Réserver avec Adam ↗</a>
+                </article>
+                <article>
+                    <img
+                        src="assets/thomas.webp" width="800" height="1000"
+                        alt="Portrait illustratif de Thomas"
+                        loading="eager"
+                        decoding="auto"
+                    >
+                    <h3>Thomas</h3>
+                    <p>Barbier · Soins de barbe</p><a class="team-link" data-barber="Thomas" href="#reservation">Réserver avec Thomas ↗</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- RÉSERVATION : démonstration locale, sans transmission -->
+        <section id="reservation" class="booking-section">
+            <div class="booking-intro">
+                <p class="eyebrow">VOTRE RENDEZ-VOUS</p>
+                <h2>Un créneau.<br><em>Rien qu'à vous.</em></h2>
+                <p>Choisissez votre prestation, votre barbier et l'horaire qui vous convient.</p>
+                <p class="demo-note">Réservation de démonstration. Les créneaux sont fictifs, aucune demande n'est envoyée au salon.</p>
+            </div>
+            <div class="booking-layout">
+                <form id="booking-form" class="booking-form">
+                    <div class="booking-fields">
+                        <div class="field"><label for="service">Prestation</label>
+                            <select id="service" required>
+                                <option value="coupe">Coupe signature — 28 €</option>
+                                <option value="barbe">Rituel barbe — 18 €</option>
+                                <option value="complet">Coupe &amp; barbe — 40 €</option>
+                            </select>
+                        </div>
+                        <div class="field"><label for="barber">Votre barbier</label>
+                            <select id="barber" required>
+                                <option value="any">Sans préférence</option>
+                                <option value="Lucas">Lucas</option><option value="Adam">Adam</option><option value="Thomas">Thomas</option>
+                            </select>
+                        </div>
+                        <div class="field date-field"><label for="booking-date">Date du rendez-vous</label>
+                            <input id="booking-date" type="date" required aria-describedby="date-help">
+                            <small id="date-help">Du mardi au samedi, de 9 h à 19 h.</small>
+                        </div>
+                    </div>
+                    <fieldset class="slots-field"><legend>Choisissez un horaire</legend>
+                        <p id="slot-help" class="field-help" role="status"></p>
+                        <div id="slots" class="slots" aria-describedby="slot-help"></div>
+                    </fieldset>
+                    <p id="mobile-booking-total" class="mobile-booking-total">45 min · 28 €</p>
+                    <button class="btn" type="submit" id="confirm-booking" disabled>Confirmer la réservation fictive</button>
+                    <p id="booking-status" role="status" class="field-help"></p>
+                    <noscript>Activez JavaScript pour utiliser la réservation de démonstration.</noscript>
+                </form>
+                <aside class="booking-summary" aria-label="Récapitulatif">
+                    <p class="eyebrow">RÉCAPITULATIF</p>
+                    <h3 id="summary-service">Coupe signature</h3>
+                    <dl>
+                        <div><dt>Barbier</dt><dd id="summary-barber">Sans préférence</dd></div>
+                        <div><dt>Date</dt><dd id="summary-date">À choisir</dd></div>
+                        <div><dt>Horaire</dt><dd id="summary-time">À choisir</dd></div>
+                        <div><dt>Durée</dt><dd id="summary-duration">45 min</dd></div>
+                    </dl>
+                    <div class="booking-total"><span>Total indicatif</span><strong id="summary-price">28 €</strong></div>
+                    <p class="summary-note">Aucun paiement ni donnée personnelle requis.</p>
+                </aside>
+            </div>
+            <div id="booking-confirmation" class="booking-confirmation" hidden tabindex="-1">
+                <h3>Rendez-vous simulé confirmé.</h3>
+                <p id="confirmation-text"></p>
+                <p>Ce rendez-vous n'existe que dans cette démonstration et sur cet appareil.</p>
+                <button type="button" class="outline-btn" id="cancel-booking">Annuler cette simulation</button>
+            </div>
+        </section>
+
+        <!-- ==================== AVIS CLIENTS ==================== -->
+        <section id="avis" class="dark">
+            <p class="eyebrow">VOS RETOURS</p>
+            <h2>La parole aux clients</h2>
+            <p id="summary" aria-live="polite"></p>
+            <div id="reviews" class="cards"></div>
+            <form id="reviewForm">
+                <h3>Partager votre expérience</h3><p class="field-help">Les avis ajoutés sont visibles uniquement sur cet appareil. Utilisez un prénom fictif pour tester.</p>
+                <label for="name">Prénom</label>
+                <input id="name" maxlength="40" required>
+                <fieldset>
+                    <legend>Votre note</legend>
+                    <div id="stars"></div>
+                </fieldset>
+                <label for="message">Votre avis</label>
+                <textarea id="message" maxlength="500" required rows="4"></textarea>
+                <button class="btn" type="submit">Ajouter un avis de démonstration</button>
+                <p id="status" role="status"></p>
+            </form>
+            <noscript>Activez JavaScript pour consulter les avis de démonstration et utiliser le formulaire.</noscript>
+        </section>
+
+        <!-- ==================== FAQ ==================== -->
+        <section id="faq">
+            <p class="eyebrow">QUESTIONS FRÉQUENTES</p>
+            <h2>Tout savoir avant votre visite.</h2>
+
+            <details>
+                <summary>Puis-je venir sans rendez-vous ?</summary>
+                <p>
+                    Nous accueillons les clients sans rendez-vous selon nos disponibilités.
+                    Nous vous recommandons toutefois de réserver un créneau. Vous pouvez tester notre réservation en ligne.
+                </p>
+            </details>
+            <details>
+                <summary>Puis-je choisir mon barbier lors de la réservation ?</summary>
+                <p>
+                    Bien sûr. Lors de votre réservation, vous pouvez demander le barbier de votre choix,
+                    sous réserve de ses disponibilités.
+                </p>
+            </details>
+            <details>
+                <summary>Proposez-vous des conseils personnalisés ?</summary>
+                <p>
+                    Chaque prestation débute par une consultation personnalisée.
+                    Nos barbiers vous accompagnent dans le choix d'une coupe adaptée à vos envies,
+                    à votre style et à votre type de cheveux.
+                </p>
+            </details>
+            <details>
+                <summary>Comment modifier ou annuler une réservation ?</summary>
+                <p>
+                    Dans cette démonstration, vous pouvez annuler votre réservation depuis le récapitulatif. Aucun rendez-vous réel n’est créé.
+                </p>
+            </details>
+            <details>
+                <summary>Quels produits utilisez-vous au salon ?</summary>
+                <p>
+                    Nous sélectionnons des produits professionnels adaptés aux différents types de cheveux
+                    et de barbe, pour assurer un soin de qualité et faciliter votre coiffage au quotidien.
+                </p>
+            </details>
+            <details>
+                <summary>Les tarifs affichés comprennent-ils tous les soins ?</summary>
+                <p>
+                    Chaque tarif correspond aux services indiqués dans notre carte des prestations.
+                    Tout soin supplémentaire vous sera présenté avant sa réalisation.
+                </p>
+            </details>
+        </section>
+
+        <!-- ==================== CONTACT ==================== -->
+        <section id="contact" class="dark">
+            <p class="eyebrow">CONTACT</p>
+            <h2>À bientôt au salon.</h2>
+            <div class="cards">
+                <article>
+                    <h3>Nous trouver</h3>
+                    <p>Lyon, 69002 — adresse fictive à définir</p>
+                    <p>04 00 00 00 00</p>
+                    <p>contact@example.com</p>
+                </article>
+                <article>
+                    <h3>Horaires</h3>
+                    <p>Mardi – Samedi : 9h – 19h</p>
+                    <p>Dimanche et lundi : fermé</p>
+                </article>
+                <article>
+                    <h3>Votre prochain rendez-vous</h3>
+                    <p>Choisissez votre prestation et votre créneau dans notre module de démonstration.</p>
+                    <a class="btn" href="#reservation">Prendre rendez-vous ↗</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        MAISON BARBER © 2026
+        <span>Projet fictif de portfolio · Coordonnées de démonstration · Photos illustratives Unsplash et Pexels · <a href="credits.html">Crédits photos</a></span>
+    </footer>
+</body>
+</html>

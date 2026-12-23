@@ -649,3 +649,65 @@ main section li a {text-decoration:underline;text-underline-offset:3px}
 .mobile-booking-total {display:none;margin:0;font-weight:700;color:#493b28}
 @media(max-width:850px){.mobile-booking-total {display:block}}
 .booking-intro > .eyebrow {color:#765323}
+/* Animations au défilement */
+
+@keyframes revealIn {
+    from {
+        opacity: 0.25;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.reveal-in {
+    animation: revealIn 0.65s ease both;
+}
+
+/* Effets de survol */
+
+@media (hover: hover) {
+    .cards article {
+        transition: transform 0.3s ease,
+                    box-shadow 0.3s ease;
+    }
+
+    .cards article:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+    }
+
+    .team article img {
+        transition: filter 0.35s ease;
+    }
+
+    .team article:hover img {
+        filter: brightness(1.1);
+    }
+
+    .btn {
+        transition: transform 0.2s ease,
+                    background 0.2s ease;
+    }
+
+    .btn:not(:disabled):hover {
+        transform: translateY(-2px);
+    }
+}
+
+/* Accessibilité */
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal-in {
+        animation: none;
+    }
+
+    .cards article,
+    .btn {
+        transition: none;
+        transform: none !important;
+    }
+}

@@ -386,3 +386,24 @@ document.addEventListener('keydown', event => {
     // Si le rendez-vous déjà enregistré est imminent, préserver son heure dans le récapitulatif.
     if(booking){selectedTime=booking.time;displayBooking();}
 })();
+if (
+    'IntersectionObserver' in window &&
+    !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+) {
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('reveal-in');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.12
+    });
+
+    document.querySelectorAll(
+        'section:not(.hero) h2, .split, .gallery img, .cards article, details'
+    ).forEach(element => {
+        observer.observe(element);
+    });
+}
